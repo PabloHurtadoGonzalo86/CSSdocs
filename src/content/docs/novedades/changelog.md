@@ -905,3 +905,44 @@ No se han detectado cambios relevantes esta semana en las fuentes vigiladas.
 - [[css-color-6] Link to issues regardig the blend colorspace, and describe the constraints (RGB space defined on 0 .. 1) #13254](https://github.com/w3c/csswg-drafts/commit/4a750c783cefebb96ef1f4112a73c04eea13861d) (2026-11-18)
 - [[pointer-animations-1][editorial] Prepare for FPWD, #14654](https://github.com/w3c/csswg-drafts/commit/bdbebbb74d96a667ead3c7e429260706b01eb426) (2026-11-18)
 - [[filter-effects-2][editorial] Prepare for FPWD #14654](https://github.com/w3c/csswg-drafts/commit/19a8f86f9ba8823af93cdda9562b0190b4ec60b4) (2026-11-18)
+
+---
+
+# Vigilancia semanal de CSS — 2026-11-30
+
+## MDN Web Docs — cambios en la referencia de CSS
+- [Fix typo and improve description of text-autospace-size (#46728)](https://github.com/mdn/content/commit/62d5bbb71d2ebf5522e48faf469b8fabfc1c1d0d) (2026-11-29)
+- [New guide: CSS rule insets (#46516)](https://github.com/mdn/content/commit/19fbab455d3289be83e951798d5da060711a7291) (2026-11-27)
+- [New data type: random-key (#46721)](https://github.com/mdn/content/commit/bbbce8b9761fb821c0688f0e40a4673b52bc3648) (2026-11-27)
+- [color and hue interpolation methods (#46699)](https://github.com/mdn/content/commit/42994d9657fd9771d5c45579521d947ba5babc05) (2026-11-25)
+- [Fix typos in four pages (#46712)](https://github.com/mdn/content/commit/8cabac65af6de8faa8ef7af3389d4b6b601a4cb4) (2026-11-25)
+- [created the text-autospace-size property (#46671)](https://github.com/mdn/content/commit/a32e2ce750837a97815278ef91aa07d3d3f73719) (2026-11-25)
+- [Add docs for `wrap-inside` CSS property (#46511)](https://github.com/mdn/content/commit/eeebbb874aeb67641b37122adf7aac42c5b8f45a) (2026-11-25)
+- [Update <alpha-value> to meet template and include associated functions. (#46700)](https://github.com/mdn/content/commit/bb5ced11c285b1039e5ee64484ca5609e45a2e93) (2026-11-25)
+- [Add associated properties section to CSS function page (#46689)](https://github.com/mdn/content/commit/8e660776b8b6557d4166f97bc1a8f26e056e7362) (2026-11-25)
+- [Update CSS values and units guide function lists (#46564)](https://github.com/mdn/content/commit/f1e9b613e408f42cb24ceb4f7ef3fb561b8f427f) (2026-11-24)
+- [Add docs for `hyphenate-limit-lines` CSS property (#46510)](https://github.com/mdn/content/commit/2f5d0e19eb706f36f837b84855f581f4bd087d15) (2026-11-24)
+- [Fix formatting issues/grammar in CSS landing/index page documentation (#46667)](https://github.com/mdn/content/commit/f93014556381d466117cc25fb6b091b0f5011411) (2026-11-24)
+- [Add associated properties for <absolute-size> data type (#46598)](https://github.com/mdn/content/commit/1c750f4aaa4462d570112a79df5e779d892e9a8d) (2026-11-24)
+- [Update filter effects documentation with new entries (#46669)](https://github.com/mdn/content/commit/5a1da3161b739a7bc7f110fbd38721376c9bb27f) (2026-11-24)
+- [Remove 's' from anchors- keywords of position-visibility (#46599)](https://github.com/mdn/content/commit/3858458a5c5bbaa528b76a09e35b7732b0a0ec0f) (2026-11-24)
+
+## CSSWG Drafts — cambios en especificaciones
+- [[css-spatial-1] Fix markup error](https://github.com/w3c/csswg-drafts/commit/5f4a01b6896384f755afa875018d7a9f0975d6c4) (2026-11-30)
+- [[css-spatial-1] Allow arbitrary rotation in environment-map](https://github.com/w3c/csswg-drafts/commit/cbb6fd3ce62f1c6a8726fcafc29742efb963683c) (2026-11-30)
+- [[css-spatial-1] Clarify prioritization of orbit axes](https://github.com/w3c/csswg-drafts/commit/9e39f5f7818d9b877fce829f2106dff34cb9065a) (2026-11-30)
+- [[css-syntax-3][editorial] Removed redundant loop in railroad diagram for ws*](https://github.com/w3c/csswg-drafts/commit/58992e551e4a0fcd809b6aea3da11af7daff9c0c) (2026-11-29)
+- [[css-spatial-1]: Demore erroneous whitespace](https://github.com/w3c/csswg-drafts/commit/7027ab6fdf3c98d9c44666820041cb075b0e28dd) (2026-11-27)
+- [[cssom-1] Expose the CSS namespace beyond Window; pin existing partials #14229](https://github.com/w3c/csswg-drafts/commit/6f177f4c13fbc3153474b66e88c25cf58ce5cfdd) (2026-07-31)
+- [[css-spatial-1] Make environment-map and the environment shorthand per-layer](https://github.com/w3c/csswg-drafts/commit/9c7ee53130057fa90efcc01c80e03478e87a9b9f) (2026-11-25)
+- [[css-spatial-1] Fix swapped initial values of z-align-self/z-align-items](https://github.com/w3c/csswg-drafts/commit/043c6ab5a0984cd999abf5c8b8615d80ccb797f7) (2026-11-25)
+- [[css-spatial-1] Declare place-self/place-items extensions as partial propdefs](https://github.com/w3c/csswg-drafts/commit/4bb74b139c04af350912b1b2fbc7474c4a236715) (2026-11-25)
+- [[css-spatial-1][editorial] Fix dfn-for on environment-map and format values](https://github.com/w3c/csswg-drafts/commit/0dcf749a119dc5820e0aeb46993487c625243522) (2026-11-25)
+- [[css-spatial-1][editorial] Use <<'property'>> for property grammar references](https://github.com/w3c/csswg-drafts/commit/5d23ee7e29c121d5236656feb7a5ef3725f002d6) (2026-11-25)
+- [[css-masking-1][editorial] fix autolink](https://github.com/w3c/csswg-drafts/commit/98292d4403cbe9bda1fe9944f758f152e8a77274) (2026-11-24)
+- [spelling](https://github.com/w3c/csswg-drafts/commit/e05d271a899c006195bf28795bfa812f24fe7071) (2026-11-23)
+- [copy-pasta](https://github.com/w3c/csswg-drafts/commit/a99370db6236f6d58c6256493d65f73c01ac1441) (2026-11-23)
+- [[css-masking-1] Reference CSS Color 4 for definitions of relative luminance and how to calculate it. #14852](https://github.com/w3c/csswg-drafts/commit/ccbd08ec339b79d54974a2bae44f812484c8ef6e) (2026-11-23)
+- [[css-color-4][editorial] Update changes](https://github.com/w3c/csswg-drafts/commit/f4fb179bb30db6c152982587f3982e0486802859) (2026-11-23)
+- [[css-color-4] Explain RGB to Luminance conversion in more detail, with notes on numerical precision, and pre-calculate conversion factors for all predefined RGB spaces #14852](https://github.com/w3c/csswg-drafts/commit/82c61c52ea140d227b91143e9fc0b3b67d1a1257) (2026-11-23)
+- [[css-color-4] Define relative and absolute luminance](https://github.com/w3c/csswg-drafts/commit/11dda14e7d3338ab80f9df115e9816ba7a925eac) (2026-11-23)
