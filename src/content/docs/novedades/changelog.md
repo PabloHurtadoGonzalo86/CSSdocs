@@ -946,3 +946,48 @@ No se han detectado cambios relevantes esta semana en las fuentes vigiladas.
 - [[css-color-4][editorial] Update changes](https://github.com/w3c/csswg-drafts/commit/f4fb179bb30db6c152982587f3982e0486802859) (2026-11-23)
 - [[css-color-4] Explain RGB to Luminance conversion in more detail, with notes on numerical precision, and pre-calculate conversion factors for all predefined RGB spaces #14852](https://github.com/w3c/csswg-drafts/commit/82c61c52ea140d227b91143e9fc0b3b67d1a1257) (2026-11-23)
 - [[css-color-4] Define relative and absolute luminance](https://github.com/w3c/csswg-drafts/commit/11dda14e7d3338ab80f9df115e9816ba7a925eac) (2026-11-23)
+
+---
+
+# Vigilancia semanal de CSS — 2026-12-07
+
+## MDN Web Docs — cambios en la referencia de CSS
+- [delete background-repeat-x and background-repeat-y pages (#46907)](https://github.com/mdn/content/commit/c9bd79b922249ab12372c2aaba4effbe7caf12ad) (2026-12-07)
+- [Spacing fix (#46842)](https://github.com/mdn/content/commit/aa92eb0b957d1e2a477faa21add93a5eb8c0ddc4) (2026-12-03)
+- [Update <baseline-position> data type (#46817)](https://github.com/mdn/content/commit/85ed6d42ddf8619c8bca4b18483789e4102ca5bd) (2026-12-03)
+- [<basic-shape> data type assocated properties and description (#46826)](https://github.com/mdn/content/commit/80519fd50bee50a8d043706712c0b124e951384a) (2026-12-03)
+- [CSS <angle> data type  (#46827)](https://github.com/mdn/content/commit/dbcc29355d6ccaeeb387f70408ab77526a372877) (2026-12-03)
+- [Update <axis> data type documentation (#46811)](https://github.com/mdn/content/commit/64a068c0ea4aa7ae56c85a213d59925c2142c178) (2026-12-03)
+- [Update to CSS circle() function (#46824)](https://github.com/mdn/content/commit/fd1c7246843187a9f7c126991d18be6feb829267) (2026-12-03)
+- [Add associated functions to <angle-percentage>  (#46828)](https://github.com/mdn/content/commit/7a7d0af85d7ae05b27fff6f5903dfae9fd0a1c51) (2026-12-03)
+- [Close unclosed CSS rules in two examples (#46774)](https://github.com/mdn/content/commit/72aed6ccb177c3121f9895079173a7be7d8977f0) (2026-12-02)
+- [Re-add white-space-trim to text guide (#46717)](https://github.com/mdn/content/commit/285647d260f10a9b5dc307fe97f93c9f9ae58eb6) (2026-12-01)
+- [Add random-item() CSS function page (#46579)](https://github.com/mdn/content/commit/8ccbb2a6a7f6df549f6e594c420051b3caa145e9) (2026-11-30)
+- [Fix typos and links (#46773)](https://github.com/mdn/content/commit/400b4d3d81d0ab35f3cc035234b754ead18faad9) (2026-11-30)
+
+## CSSWG Drafts — cambios en especificaciones
+- [[css-spatial-1] Mark open issue in draft. #14899](https://github.com/w3c/csswg-drafts/commit/7165e47d6189367340e6e33a6913826619994150) (2026-12-07)
+- [[css-spatial-1][editorial] Fix bikeshed error](https://github.com/w3c/csswg-drafts/commit/5078bf9282a733e66f19f692ee7ff532f57c9842) (2026-12-07)
+- [[css-spatial-1] Reminder that y-axis is down.](https://github.com/w3c/csswg-drafts/commit/6408c84a399d5e1cc3f54fc7116aadae0bc64231) (2026-12-07)
+- [[css-color-4][explainer] Linkify](https://github.com/w3c/csswg-drafts/commit/9e5204fbd341d61a95988631cd968b576a8e8f9b) (2026-12-07)
+- [[css-color-4][explainer] gamut mapping figure](https://github.com/w3c/csswg-drafts/commit/5b5ef76fd95260b72ed24d93cb83729b3b355475) (2026-12-07)
+- [[css-color-4][explainer] pretty diagrams](https://github.com/w3c/csswg-drafts/commit/f7f499ba34f028c21923209c674823bbb4b7c585) (2026-12-06)
+- [Fix typo](https://github.com/w3c/csswg-drafts/commit/e6045781852c9467ecc7c803a952edcdfa456c73) (2026-12-05)
+- [[css-color-4][explainer] User needs](https://github.com/w3c/csswg-drafts/commit/b3d6062bd52e6785534e54105f05dcb22dcef65e) (2026-12-04)
+- [[css-color-5][editorial] Link Issue 14487 in changes](https://github.com/w3c/csswg-drafts/commit/a3f5f4218d431d587bc550f83ab6e29f8af86cca) (2026-12-04)
+- [[css-color-5][editorial] linkfix](https://github.com/w3c/csswg-drafts/commit/adf16463ff3ff0ed3687ce8b890cc0fbdd80db0c) (2026-12-04)
+- [[css-color-5] Define serialization of light-dark() and other origin colors (#14115)](https://github.com/w3c/csswg-drafts/commit/602092c77c70f5f7c2316f68c0c65daf7519177b) (2026-12-04)
+- [[css-color-4][editorial] List two color-mix tests as not relevant for this level](https://github.com/w3c/csswg-drafts/commit/18878f6c631bc58b8d358b9659da53120cf83b4a) (2026-12-04)
+- [[css-color-4] Define which colors interpolate in sRGB by default #14714](https://github.com/w3c/csswg-drafts/commit/0808413d26663e20518b9dc0ad38e9d0ee55c59d) (2026-12-04)
+- [[css-color-5] Keep explicit alpha when serializing relative colors](https://github.com/w3c/csswg-drafts/commit/a1755f055ff0c16562576cc221b39a6a63c07555) (2026-12-04)
+- [[css-color-5] Use a tolerance when comparing color-mix() percentages with 100%/N (#13320)](https://github.com/w3c/csswg-drafts/commit/041a213e5203ce006eb116be44f74ad360d810d1) (2026-12-04)
+- [[css-color-5][editorial] Correct two examples](https://github.com/w3c/csswg-drafts/commit/0fe833c71c78b70111d8c1c4fc74eb731455a719) (2026-12-04)
+- [[css-color-5] Clarify color-mix() serialization edge cases (#10772)](https://github.com/w3c/csswg-drafts/commit/e59e4eece3909ca034015c20ba261e66926b41bc) (2026-12-04)
+- [[css-fonts-4] Remove @historical-forms #13826](https://github.com/w3c/csswg-drafts/commit/b6ac2174a3fb9780aa1b1c10dff4dfd8f917534a) (2026-12-03)
+- [[css-fonts-4] Add oblique-only to the font-synthesis shorthand #14887](https://github.com/w3c/csswg-drafts/commit/3ebc1b08341fe2844f8518a492c21d69d1007c67) (2026-12-03)
+- [[css-fonts-4][editorial] Correct the feature tags in the @swash example](https://github.com/w3c/csswg-drafts/commit/1c6be961966baceadc98469582786e0fb0d09a57) (2026-12-03)
+- [[css-fonts-4] Remove parse-time upper limits on @styleset and @character-variant indexes #14657](https://github.com/w3c/csswg-drafts/commit/2cae9fa41277e9554ed3da29b8dd3f35a837c5ba) (2026-12-03)
+- [[css-color-5][editorial] Relative alpha is no longer at risk #13705](https://github.com/w3c/csswg-drafts/commit/01e8e9592c077c5ec25a4e0fa3c90b0b3be81cc1) (2026-12-03)
+- [[css-color][editorial] Update changes, more wpt](https://github.com/w3c/csswg-drafts/commit/9b64398597933930fc620c4d81fb84249b6e7402) (2026-12-03)
+- [[css-color] Move 7-color calibrated inks to CSS Color 6; CSS Color 5 is now restricted to CMYK. #13705](https://github.com/w3c/csswg-drafts/commit/83d94e179434c00a9e9457b44fb43efccb0bab97) (2026-12-03)
+- [[css-fonts-4][editorial] Remove the dropped font-variant descriptor from two examples #2531](https://github.com/w3c/csswg-drafts/commit/4dcd79e979d92315b0442865f095c8254d003434) (2026-12-03)
